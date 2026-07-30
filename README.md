@@ -1,4 +1,5 @@
-# Earthquake Aftershock Analysis Dashboard
+Earthquake Aftershock Analysis and Prediction 
+System Using Machine Learning 
 
 Dashboard for analyzing earthquake aftershock patterns from USGS data. Processes raw seismic records, identifies aftershock sequences, applies spatial clustering, and provides an interactive web interface for exploration and analysis.
 
